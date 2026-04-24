@@ -1,0 +1,16 @@
+# YOLO data config for Fire/Smoke detection
+# Dataset: https://www.kaggle.com/datasets/roscoekerby/firesmoke-detection-yolo-v9
+#
+# После запуска scripts/prepare_data.py получается такая структура:
+#   datasets/firesmoke/
+#     images/{train,val,test}/*.jpg
+#     labels/{train,val,test}/*.txt  (YOLO-формат: class cx cy w h, нормализованные 0..1)
+
+path: ../datasets/firesmoke   # корень датасета относительно файла
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: fire
+  1: smoke
